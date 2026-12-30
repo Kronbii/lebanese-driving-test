@@ -34,7 +34,7 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^5.0.0",
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "playwright-core": "^1.65.1",
     "tsx": "^4.23.16",
     "typescript": "^5.8.0",
